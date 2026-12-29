@@ -4,7 +4,6 @@
 <version>DarkSouls3</version>
 <bigendian>False</bigendian>
 <entries>
-<text id="25">%null%</text>
 <text id="13021500">License Code: Thomas Kirk</text>
 <text id="13021501">%null%</text>
 <text id="13021502">%null%</text>
@@ -366,25 +365,6 @@
 <text id="13021858">%null%</text>
 <text id="13021859">%null%</text>
 <text id="13021860">Text Data: The Re-education Center</text>
-<text id="13021861">%null%</text>
-<text id="13021862">%null%</text>
-<text id="13021863">%null%</text>
-<text id="13021864">%null%</text>
-<text id="13021865">%null%</text>
-<text id="13021866">%null%</text>
-<text id="13021867">%null%</text>
-<text id="13021868">%null%</text>
-<text id="13021869">%null%</text>
-<text id="13021870">Audio Record: Researcher's Log</text>
-<text id="13021871">%null%</text>
-<text id="13021872">%null%</text>
-<text id="13021873">%null%</text>
-<text id="13021874">%null%</text>
-<text id="13021875">%null%</text>
-<text id="13021876">%null%</text>
-<text id="13021877">%null%</text>
-<text id="13021878">%null%</text>
-<text id="13021879">%null%</text>
 <text id="13021880">Video Record: Testing New Components</text>
 <text id="13021881">%null%</text>
 <text id="13021882">%null%</text>
